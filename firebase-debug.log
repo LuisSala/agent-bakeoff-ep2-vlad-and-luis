@@ -1,0 +1,16 @@
+[debug] [2025-08-08T23:21:52.817Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-08T23:21:52.819Z] > authorizing via signed-in user (luis@luissala.altostrat.com)
+[debug] [2025-08-09T00:12:19.315Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-09T00:12:19.317Z] > authorizing via signed-in user (luis@luissala.altostrat.com)
+[debug] [2025-08-09T03:49:53.118Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-09T03:49:53.120Z] > authorizing via signed-in user (luis@luissala.altostrat.com)
+[debug] [2025-08-11T22:52:39.387Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-11T22:52:39.389Z] > authorizing via signed-in user (luis@luissala.altostrat.com)
+[debug] [2025-08-13T04:43:22.153Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-13T04:43:22.155Z] > authorizing via signed-in user (luis@luissala.altostrat.com)
+[debug] [2025-08-13T22:52:27.888Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-13T22:52:27.890Z] > authorizing via signed-in user (luis@luissala.altostrat.com)
+[debug] [2025-08-13T22:56:11.908Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-13T22:56:11.910Z] > authorizing via signed-in user (luis@luissala.altostrat.com)
+[debug] [2025-08-13T22:58:41.124Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-13T22:58:41.126Z] > authorizing via signed-in user (luis@luissala.altostrat.com)
